@@ -1,0 +1,7 @@
+# Supp. C.1, Tab. 10: the target is fully flattened (with kappa_t(0)), the prior keeps the exponent
+# of Eq. (9).
+name: decoupling_target_flat
+banks: [ViT-B-32/KnOTS, ViT-B-32/CE-0.004, ViT-B-32/CE-0.008, ViT-B-32/CE-0.014, ViT-B-32/CE-0.043, ViT-B-32/CE-0.084,
+        ViT-B-32/CF-0.084, ViT-B-32/CF-0.116, ViT-B-32/CF-0.188]
+p: 0
+p_prior: rule

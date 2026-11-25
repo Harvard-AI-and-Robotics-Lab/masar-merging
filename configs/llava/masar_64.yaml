@@ -1,0 +1,10 @@
+# MASAR on the eight MM-MergeBench experts of LLaVA-1.5-7B (Supp. Tab. 22): 64 unlabeled training images
+# per task with all their questions, one draw.
+name: llava_masar_64
+budget: 64
+draws: [0]
+first_question_only: false
+p_max: 0.75
+nu: 0.5
+eps: 0.01
+g: 0.5

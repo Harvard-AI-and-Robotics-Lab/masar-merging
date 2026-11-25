@@ -1,0 +1,4 @@
+# Supp. C.5, Tab. 16: one exponent per expert, p_t = p_max max(0, 1 - 1/rho_t).
+name: p_per_expert
+banks: [ViT-B-32/Mix-1, ViT-B-32/Mix-2, ViT-B-32/KnOTS, ViT-B-32/CE-0.014, ViT-B-32/CF-0.084, ViT-B-32/CF-0.188]
+p_per_expert: true

@@ -1,0 +1,7 @@
+# Tab. 1, "weight input prior -> identity": C_t = 1/2 N(Sigma_t) + 1/2 I, flat targets, one lambda on labels.
+name: tab1_identity_prior
+banks: [ViT-B-32/KnOTS]
+p: 0
+prior: identity
+scale: labels
+evaluate: {selection: labels}

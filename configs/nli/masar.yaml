@@ -1,0 +1,11 @@
+# MASAR on the six KnOTS NLI experts of Llama-3-8B (Tab. 3, Supp. Tab. 19): one unlabeled training pair
+# per task, five draws.
+name: nli_masar
+budget: 1
+draws: [0, 1, 2, 3, 4]
+p: rule
+p_max: 0.75
+scale: kappa
+nu: 0.5
+eps: 0.01
+g: 0.5

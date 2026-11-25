@@ -1,0 +1,3 @@
+# Supp. C.5, Tab. 16: MASAR (one p per bank) on the two mixed banks.
+name: mixed_banks
+banks: [ViT-B-32/Mix-1, ViT-B-32/Mix-2]

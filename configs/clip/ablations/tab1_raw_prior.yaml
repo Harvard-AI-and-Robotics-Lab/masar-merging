@@ -1,0 +1,8 @@
+# Tab. 1, "weight input prior -> raw update": the prior of Eq. (5) at exponent 1 (normalized Gram of dW_t, as ACTMat and
+# ReForge), flat targets, one lambda on labels.
+name: tab1_raw_prior
+banks: [ViT-B-32/KnOTS]
+p: 0
+p_prior: raw
+scale: labels
+evaluate: {selection: labels}

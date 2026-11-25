@@ -1,0 +1,53 @@
+# The 14 CLIP banks of the paper (Sec. 5.1, Supp. B.1), eight LoRA experts each, in the task order of
+# masar/clip_data.py. A bank is named <backbone>/<family>-<median expert margin on one image> (Sec. 4.1).
+# adapters: the KnOTS Hugging Face repos at pinned revisions, or `hub` for our banks (folder <bank>/<task> of
+# `hub_repo`, or of a local copy given with --banks-dir or MASAR_BANKS_DIR).
+# train: the loss of scripts/train_clip_lora.py for the bank.
+
+hub_repo: MolAlexandre/masar-clip-lora-banks
+hub_revision: 94ac07ca2379e2749ba82366be1503b9148cb1e5
+
+knots_tasks: {cars: stanford_cars, dtd: dtd, eurosat: eurosat, gtsrb: gtsrb, mnist: mnist, resisc45: resisc45,
+              sun397: sun397, svhn: svhn}
+
+banks:
+  ViT-B-32/KnOTS:
+    backbone: ViT-B-32
+    adapters:
+      repo: hoffman-lab/KnOTS-ViT-B-32_lora_R16_{hf_task}
+      revisions: {cars: 0af29da6a0134900390aff9523969a7fa7ce6218, dtd: 1c6f6bc478f98a4d80e1ef149f01329effedfcd0,
+                  eurosat: 38afd770541f9ed6d1c1eb74be85b72d05963963, gtsrb: e35acf66b45e542cbba5a689ca828de37397a10f,
+                  mnist: c1d8a9faecc2aa319d993eead4e076f8464ce249, resisc45: 84d45318abd848492c70cf65ccf4a588e1e0d4dc,
+                  sun397: b9e7e913724cea474b0db0d998ca4190ee95dc06, svhn: 78bb9a59e4ba1c79412fe302f1e841322e1eed87}
+  ViT-B-32/CE-0.004: {backbone: ViT-B-32, adapters: hub, train: {scale: 10000}}
+  ViT-B-32/CE-0.008: {backbone: ViT-B-32, adapters: hub, train: {scale: 3000}}
+  ViT-B-32/CE-0.014: {backbone: ViT-B-32, adapters: hub, train: {scale: 1000}}
+  ViT-B-32/CE-0.043: {backbone: ViT-B-32, adapters: hub, train: {scale: 300}}
+  ViT-B-32/CE-0.084: {backbone: ViT-B-32, adapters: hub, train: {scale: 100}}
+  ViT-B-32/CF-0.084: {backbone: ViT-B-32, adapters: hub, train: {scale: 10000, cosface_margin: 0.05}}
+  ViT-B-32/CF-0.116: {backbone: ViT-B-32, adapters: hub, train: {scale: 10000, cosface_margin: 0.10, cosface_cap: 0.8}}
+  ViT-B-32/CF-0.188: {backbone: ViT-B-32, adapters: hub, train: {scale: 10000, cosface_margin: 0.20, cosface_cap: 0.8}}
+
+  ViT-L-14/KnOTS:
+    backbone: ViT-L-14
+    adapters:
+      repo: hoffman-lab/KnOTS-ViT-L-14_lora_R16_{hf_task}
+      revisions: {cars: 086c5d7f1abc4d71bc3e36168a97180edc0cd00e, dtd: d6cdade9cd639a471ac3b2a6469dbce3bb4062fe,
+                  eurosat: fc0ccfcdf5399abf26ef4e9abea26090e430ee6a, gtsrb: 2feabf66c2570e79cc665048a22c4c24bfc1a45a,
+                  mnist: 188cde01e281a4dee57eba01a6b9edd072410481, resisc45: 71479b422ee7cba33ceba0858297a0015efe258b,
+                  sun397: 38df810807c0f264ff1b3820f7c54d50038a19ba, svhn: 25362ea47696d611ebb8cfe34fc589549685317c}
+  ViT-L-14/CE-0.007: {backbone: ViT-L-14, adapters: hub, train: {scale: 10000}}
+  ViT-L-14/CE-0.097: {backbone: ViT-L-14, adapters: hub, train: {scale: 100}}
+  ViT-L-14/CF-0.100: {backbone: ViT-L-14, adapters: hub, train: {scale: 10000, cosface_margin: 0.05}}
+  ViT-L-14/CF-0.231: {backbone: ViT-L-14, adapters: hub, train: {scale: 10000, cosface_margin: 0.20, cosface_cap: 0.8}}
+
+# Mixed banks (Supp. C.5): four KnOTS experts and four CF-0.188 experts.
+mixed:
+  ViT-B-32/Mix-1:
+    backbone: ViT-B-32
+    experts: {cars: ViT-B-32/KnOTS, dtd: ViT-B-32/CF-0.188, eurosat: ViT-B-32/KnOTS, gtsrb: ViT-B-32/CF-0.188,
+              mnist: ViT-B-32/CF-0.188, resisc45: ViT-B-32/KnOTS, sun397: ViT-B-32/KnOTS, svhn: ViT-B-32/CF-0.188}
+  ViT-B-32/Mix-2:
+    backbone: ViT-B-32
+    experts: {cars: ViT-B-32/CF-0.188, dtd: ViT-B-32/KnOTS, eurosat: ViT-B-32/CF-0.188, gtsrb: ViT-B-32/KnOTS,
+              mnist: ViT-B-32/KnOTS, resisc45: ViT-B-32/CF-0.188, sun397: ViT-B-32/CF-0.188, svhn: ViT-B-32/KnOTS}

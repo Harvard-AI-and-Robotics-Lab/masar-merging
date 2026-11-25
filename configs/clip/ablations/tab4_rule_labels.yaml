@@ -1,0 +1,6 @@
+# Tab. 4, row "Eq. (9), lambda grid" (MASAR+ in Supp. Tab. 18): p from Eq. (9), one lambda chosen on
+# labels.
+name: tab4_rule_labels
+banks: all
+scale: labels
+evaluate: {selection: labels}

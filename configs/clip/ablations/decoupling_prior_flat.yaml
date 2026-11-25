@@ -1,0 +1,5 @@
+# Supp. C.1, Tab. 10: the target keeps the exponent of Eq. (9), the prior is fully flattened.
+name: decoupling_prior_flat
+banks: [ViT-B-32/KnOTS, ViT-B-32/CE-0.004, ViT-B-32/CE-0.008, ViT-B-32/CE-0.014, ViT-B-32/CE-0.043, ViT-B-32/CE-0.084,
+        ViT-B-32/CF-0.084, ViT-B-32/CF-0.116, ViT-B-32/CF-0.188]
+p_prior: 0

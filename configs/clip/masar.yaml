@@ -1,0 +1,12 @@
+# MASAR (Algorithm 1), Tabs. 2-3 and Supp. Tab. 18. Every key is set to its paper value;
+# scripts/merge_clip.py documents every key.
+name: masar                 # output folder: <out>/masar/<bank>/<run>
+banks: all                  # the 14 banks of configs/clip/banks.yaml, or a list such as [ViT-B-32/KnOTS]
+images: 1                   # unlabeled calibration images per task
+draws: [0, 1, 2, 3, 4]      # draw d uses calibration image d of each task
+p: rule                     # p = p_max max(0, 1 - 1/rho), Eq. (9)
+p_max: 0.75                 # ceiling of the exponent, Eq. (9)
+scale: kappa                # lambda_t = nu kappa_t(p), Eqs. (10)-(11)
+nu: 0.5                     # common factor of the scales, Eq. (10)
+eps: 0.01                   # ridge of the weight input prior, Eq. (5)
+g: 0.5                      # weight of the image moment in the metric, Eq. (6)

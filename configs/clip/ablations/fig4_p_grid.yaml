@@ -1,0 +1,4 @@
+# Fig. 4: MASAR at every fixed p of the grid, with its own scales lambda_t = kappa_t(p) / 2.
+name: fig4_p_grid
+banks: all
+p: [0.0, 0.25, 0.5, 0.75, 1.0]

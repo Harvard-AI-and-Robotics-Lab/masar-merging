@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "masar"
+version = "1.0.0"
+description = "MASAR (Margin-Aware Spectral Adaptation): merging LoRA experts from one unlabeled input per task"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+# Versions used for the paper's results (Python 3.12.13, CUDA 12.8). Other versions may change the last digits.
+dependencies = [
+    "torch==2.11.0",
+    "transformers==5.17.0",
+    "datasets==5.0.1",
+    "huggingface_hub==1.31.0",
+    "safetensors==0.8.0",
+    "numpy==2.5.2",
+    "pillow==12.3.0",
+    "pyyaml==6.0.3",
+]
+
+[project.optional-dependencies]
+train = ["peft==0.21.0"]
+llava = ["remotezip==0.12.6", "pycocoevalcap==1.2"]
+
+[tool.setuptools]
+packages = ["masar"]

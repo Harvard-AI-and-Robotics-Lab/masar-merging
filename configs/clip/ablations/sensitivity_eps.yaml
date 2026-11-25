@@ -1,0 +1,4 @@
+# Supp. C.2, Tab. 11: eps of Eq. (5), the same images for every value.
+name: sensitivity_eps
+banks: [ViT-B-32/KnOTS, ViT-B-32/CE-0.008, ViT-B-32/CE-0.014, ViT-B-32/CF-0.084, ViT-B-32/CF-0.188]
+sweep: {eps: [0.001, 0.003, 0.01, 0.03, 0.1]}

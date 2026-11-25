@@ -1,0 +1,6 @@
+# Fig. 5b: lambda_t = nu kappa_t for other common factors nu. dW* is linear in nu, so one merge at nu = 1 is scored at
+# every factor.
+name: fig5b_nu
+banks: all
+nu: 1.0
+evaluate: {scales: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]}

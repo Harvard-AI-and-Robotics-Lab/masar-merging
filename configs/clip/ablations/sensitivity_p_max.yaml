@@ -1,0 +1,4 @@
+# Supp. C.2, Tab. 13: p_max of Eq. (9).
+name: sensitivity_p_max
+banks: all
+sweep: {p_max: [0.5, 0.625, 0.75, 0.875, 1.0]}

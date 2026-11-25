@@ -1,0 +1,5 @@
+# Fig. 5a: p from Eq. (9) and the common scale lambda_t = 1.
+name: fig5a_constant_one
+banks: all
+scale: constant
+nu: 1.0

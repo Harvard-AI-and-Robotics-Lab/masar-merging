@@ -1,0 +1,9 @@
+# Supp. C.2, Tab. 12: g of Eq. (6) against the number of images per task, ten draws of 256 images
+# (list image_weight of data/clip_splits.json; a budget takes the first N images). At g = 1 the
+# symmetric pseudoinverse replaces the inverse.
+name: image_weight_budget
+banks: [ViT-B-32/KnOTS, ViT-B-32/CE-0.014, ViT-B-32/CF-0.084, ViT-B-32/CF-0.188]
+image_list: image_weight
+images: [1, 16, 32, 64, 256]
+draws: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+sweep: {g: [0.0, 0.1, 0.25, 0.4, 0.5, 0.75, 0.975, 1.0]}

@@ -1,0 +1,4 @@
+# Fig. 6: MASAR with 8 to 256 unlabeled images per task (the first N calibration images), on the four banks of Tab. 2.
+name: fig6_budget
+banks: [ViT-B-32/KnOTS, ViT-B-32/CE-0.014, ViT-B-32/CF-0.084, ViT-B-32/CF-0.188]
+images: [8, 16, 32, 64, 256]

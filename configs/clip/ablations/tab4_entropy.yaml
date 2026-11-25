@@ -1,0 +1,7 @@
+# Tab. 4, row "min. entropy": p and lambda chosen without labels by the smallest prediction entropy of softmax(100 z) on
+# the calibration image of each task, the criterion of AdaMerging and TARA, over the same grids as the labeled rows.
+name: tab4_entropy
+banks: all
+p: [0.0, 0.25, 0.5, 0.75, 1.0]
+scale: labels
+evaluate: {selection: entropy}

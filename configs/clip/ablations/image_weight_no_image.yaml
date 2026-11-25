@@ -1,0 +1,6 @@
+# Supp. C.2, Tab. 12, zero images: the prior alone (g = 0), p = 0 and lambda_t = 1/2.
+name: image_weight_no_image
+banks: [ViT-B-32/KnOTS, ViT-B-32/CE-0.014, ViT-B-32/CF-0.084, ViT-B-32/CF-0.188]
+images: 0
+scale: constant
+nu: 0.5

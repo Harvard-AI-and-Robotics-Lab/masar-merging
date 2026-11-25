@@ -1,0 +1,8 @@
+# Tab. 1, "- weight input prior (image moment only)": flat targets (p = 0); the metric is the image moment with its
+# off-diagonal entries scaled by 0.9 (as RegMean), plus a ridge of 1e-4 x its mean diagonal; one lambda on labels.
+name: tab1_image_only
+banks: [ViT-B-32/KnOTS]
+p: 0
+metric: image_only
+scale: labels
+evaluate: {selection: labels}

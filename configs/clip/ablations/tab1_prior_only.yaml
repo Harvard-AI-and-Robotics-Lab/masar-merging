@@ -1,0 +1,9 @@
+# Tab. 1, "- image (weight input prior only)": C_t = N(P_t(0)), flat targets, one lambda on labels. The images are not
+# used by the merge, so one draw suffices.
+name: tab1_prior_only
+banks: [ViT-B-32/KnOTS]
+draws: [0]
+p: 0
+g: 0
+scale: labels
+evaluate: {selection: labels}

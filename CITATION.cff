@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "MASAR: Margin-Aware Spectral Adaptation for LoRA merging"
+repository-code: "https://github.com/Harvard-AI-and-Robotics-Lab/masar-merging"
+license: MIT
+authors:
+  - family-names: Molohio
+    given-names: Alexandre
+  - family-names: Azpitarte
+    given-names: Gabriel
+  - family-names: El Ouahidi
+    given-names: Zakaria
+  - family-names: Li
+    given-names: Weiyue
+  - family-names: Luo
+    given-names: Yan
+  - family-names: Wang
+    given-names: Mengyu
+preferred-citation:
+  type: article
+  title: "Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation"
+  journal: "arXiv preprint"
+  year: 2026
+  authors:
+    - family-names: Molohio
+      given-names: Alexandre
+    - family-names: Azpitarte
+      given-names: Gabriel
+    - family-names: El Ouahidi
+      given-names: Zakaria
+    - family-names: Li
+      given-names: Weiyue
+    - family-names: Luo
+      given-names: Yan
+    - family-names: Wang
+      given-names: Mengyu
